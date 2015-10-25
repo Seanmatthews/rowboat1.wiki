@@ -1,1 +1,4 @@
 Welcome to the rowboat1 wiki!
+
+## Install
+[[Vagrant JoyStick Setup|VagrantJoystick]]
