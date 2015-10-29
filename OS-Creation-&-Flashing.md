@@ -14,6 +14,8 @@ This page covers all things having to do with creating OSes for development and 
 
 ## Docker Image Creation
 ### Base Image
+NOTA BENE: DOES NOT CURRENTLY WORK
+
 There might exist a better way to do this, but I couldn't figure out how to unpack an IMG file in such a way that would result in a filesystem which would work as a docker image. The roundabout 
 
 1. `tar -cvpzf backup.tar.gz --exclude=/backup.tar.gz --one-file-system /`
@@ -22,3 +24,4 @@ There might exist a better way to do this, but I couldn't figure out how to unpa
 
 ### References
 * https://help.ubuntu.com/community/BackupYourSystem/TAR
+* http://stackoverflow.com/questions/23735149/docker-image-vs-container
