@@ -1,4 +1,3 @@
-# Budget
 This is really for my own personal edification, but I figured I’d post it for everyone to get an idea of what something like this costs.
 
 ## Estimated Maximums
