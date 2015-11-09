@@ -5,6 +5,8 @@ Video cameras onboard the sub will primarily be used for navigation and obstacle
 
 ### Requirements
 Numbered by importance:
+1. one
+
 1. 1. Cost - I’m bankrolling this thing myself!
 1. 1. FPS - As out primary method of obstacle detection and navigation, anything more than 60 FPS suffices.
 1. 1. Latency - The higher the latency, the more of delay on which the sub operates.
