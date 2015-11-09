@@ -5,6 +5,5 @@ Welcome to the rowboat1 wiki!
 * [[OS Creation & Flashing|OS Creation & Flashing]]
 
 ## Ancillary
-[[Budget|Budget]]
-
-[[Thoughts|Thoughts]]
+* [[Budget|Budget]]
+* [[Thoughts|Thoughts]]
