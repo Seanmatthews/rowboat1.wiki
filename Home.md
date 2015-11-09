@@ -1,7 +1,7 @@
 Welcome to the rowboat1 wiki!
 
 ## Install & Setup
-* [[Vagrant JoyStick Setup|VagrantJoystick]]
+* [[Vagrant JoyStick Setup|Vagrant Joystick Setup]]
 * [[OS Creation & Flashing|OS Creation & Flashing]]
 * [[OS Installations|OS Installations]]
 
