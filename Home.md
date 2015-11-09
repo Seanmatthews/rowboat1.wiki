@@ -5,7 +5,7 @@ Welcome to the rowboat1 wiki!
 * [[OS Creation & Flashing|OS Creation & Flashing]]
 
 ## Component Research
-* 
+* [[IMU|IMU]]
 
 ## Ancillary
 * [[Budget|Budget]]
