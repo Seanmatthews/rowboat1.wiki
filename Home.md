@@ -4,6 +4,9 @@ Welcome to the rowboat1 wiki!
 * [[Vagrant JoyStick Setup|VagrantJoystick]]
 * [[OS Creation & Flashing|OS Creation & Flashing]]
 
+## Component Research
+* 
+
 ## Ancillary
 * [[Budget|Budget]]
 * [[Thoughts|Thoughts]]
