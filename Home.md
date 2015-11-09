@@ -9,6 +9,7 @@ Welcome to the rowboat1 wiki!
 * [[IMU|IMU]]
 * [[Acoustic Sensor|Acoustic Sensor]]
 * [[Imaging|Imaging]]
+* [[Batteries|Batteries]]
 
 ## Ancillary
 * [[Budget|Budget]]
