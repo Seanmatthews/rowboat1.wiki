@@ -10,6 +10,7 @@ Welcome to the rowboat1 wiki!
 * [[Acoustic Sensor|Acoustic Sensor]]
 * [[Imaging|Imaging]]
 * [[Batteries|Batteries]]
+* [[SBC|SBC]]
 
 ## Ancillary
 * [[Budget|Budget]]
