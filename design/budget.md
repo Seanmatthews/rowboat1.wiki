@@ -23,3 +23,5 @@ This is really for my own personal edification, but I figured I’d post it for 
 - TP-Link TL-SG1005D Switch, $17
 - BlueROV, $1300
 - SquareSpace website, $90
+- PWM controllers, $60
+- Terminal connectors, $7
