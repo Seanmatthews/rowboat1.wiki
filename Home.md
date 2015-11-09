@@ -7,6 +7,7 @@ Welcome to the rowboat1 wiki!
 
 ## Design
 * [[System Design|System Design]]
+* [[Power Budget|Power Budget]]
 
 ## Component Research
 * [[IMU|IMU]]
