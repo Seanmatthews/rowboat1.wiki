@@ -5,6 +5,9 @@ Welcome to the rowboat1 wiki!
 * [[OS Creation & Flashing|OS Creation & Flashing]]
 * [[OS Installations|OS Installations]]
 
+## Design
+* [[System Design|System Design]]
+
 ## Component Research
 * [[IMU|IMU]]
 * [[Acoustic Sensor|Acoustic Sensor]]
