@@ -25,3 +25,4 @@ This is really for my own personal edification, but I figured I’d post it for 
 - PWM controllers, $60
 - Terminal connectors, $7
 - Jumper wires, $20
+- TRENDNet 5 port switch, $16
