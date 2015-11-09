@@ -5,4 +5,5 @@ Welcome to the rowboat1 wiki!
 
 ## Ancillary
 [[Budget|Budget]]
+
 [[Thoughts|Thoughts]]
