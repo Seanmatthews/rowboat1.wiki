@@ -7,6 +7,7 @@ Welcome to the rowboat1 wiki!
 
 ## Component Research
 * [[IMU|IMU]]
+* [[Acoustic Sensor|Acoustic Sensor]]
 
 ## Ancillary
 * [[Budget|Budget]]
