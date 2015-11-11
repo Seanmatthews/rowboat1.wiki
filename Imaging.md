@@ -22,8 +22,10 @@ Numbered by importance:
 
 ### Candidates
 - https://en.ids-imaging.com/store/produkte/kameras/usb-3-0-kameras/ueye-le.html
-- http://www.theimagingsource.com/en_US/products/cameras/usb-cmos-ccd-color/dfk23ux174/
-- http://subcimaging.com/product/1cam-3d/
+- http://www.theimagingsource.com/en_US/products/cameras/usb-cmos-ccd-color/dfk23ux174/, $600
+- http://subcimaging.com/product/1cam-3d/ (too expensive, $30k)
+- http://www.matrix-vision.com/home-en.html
+- http://www.oemcameras.com/enclosed-cameras/, $various
 
 ## Still Imaging
 Any still imaging devices onboard will only operate as high definition frame grabbers for scenes of interest (or merely intermittently). 
