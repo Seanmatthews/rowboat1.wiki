@@ -26,3 +26,4 @@ Fully Drained Shutoff Voltage: 10-12v
 - [Tenergy 16v 4.4AH Pack](http://www.all-battery.com/tenergy16v4400mahlifepo4batterypack.aspx)
 - [Tenergy 16v charger](http://www.all-battery.com/TenergyBatteryCharger01304.aspx)
 - [Tenergy Individual Cell Specs](http://www.all-battery.com/Tenergy3.2V1450mAhLiFePO418650RechargeableBattery-30085-0.aspx)
+- [100 Watt 5v DC/DC Converter](http://www.amazon.com/DROK-Converter-Step-down-Transformer-Waterproof/dp/B00CE75K0W)
