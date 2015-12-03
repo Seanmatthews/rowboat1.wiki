@@ -16,3 +16,13 @@
 - http://www.batteryspace.com/custom-polymer-lifepo4-battery-pack-12-8v-20ah-256wh-16a-rate-24-0.aspx
 - http://www.batteryspace.com/lifepo4-42120e-m-size-cell-3-2v-10-ah-50a-rate-32wh-3-0---un-38-3-passed.aspx
 —- Thick.. can connect 4 in serial to make a 12V. Use 4 like this to get some serious amp hours. Put them in a pcb tube?
+
+## Prototype Pack
+Get 2x of these packs and 1x charger.
+Full Charge Peak Voltage: 18.5v
+Nominal Operating Voltage: 16v
+Fully Drained Shutoff Voltage: 10-12v
+
+- [Tenergy 16v 4.4AH Pack](http://www.all-battery.com/tenergy16v4400mahlifepo4batterypack.aspx)
+- [Tenergy 16v charger](http://www.all-battery.com/TenergyBatteryCharger01304.aspx)
+- [Tenergy Individual Cell Specs](http://www.all-battery.com/Tenergy3.2V1450mAhLiFePO418650RechargeableBattery-30085-0.aspx)
