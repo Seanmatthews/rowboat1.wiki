@@ -40,14 +40,22 @@ Numbered by importance:
 
 ### Candidates
 - Point Grey
+-- https://www.ptgrey.com/grasshopper3-23-mp-color-usb3-vision-sony-pregius-imx174
 -- https://www.ptgrey.com/blackfly-23-mp-color-usb3-vision-sony-pregius-imx249
 -- https://www.ptgrey.com/grasshopper3-50-mp-color-usb3-vision-sony-pregius-imx250
 -- https://www.ptgrey.com/grasshopper3-32-mp-color-usb3-vision-sony-pregius-imx252
-- https://en.ids-imaging.com/store/produkte/kameras/usb-3-0-kameras/ueye-le.html
-- http://www.theimagingsource.com/en_US/products/cameras/usb-cmos-ccd-color/dfk23ux174/, $600
-- http://subcimaging.com/product/1cam-3d/ (too expensive, $30k)
-- http://www.matrix-vision.com/home-en.html
-- http://www.oemcameras.com/enclosed-cameras/, $various
+- Matrix Vision
+-- https://www.matrix-vision.com/USB3-vision-camera-mvbluefox3-2.html?camera=mvBlueFOX3-2024C
+-- https://www.matrix-vision.com/USB3-vision-camera-mvbluefox3-2.html?camera=mvBlueFOX3-2024aC
+-- https://www.matrix-vision.com/USB3-vision-camera-mvbluefox3-2.html?camera=mvBlueFOX3-2051C
+-- https://www.matrix-vision.com/USB3-vision-camera-mvbluefox3-2.html?camera=mvBlueFOX3-2032C
+- IDS Imaging
+-- https://en.ids-imaging.com/store/produkte/kameras/ui-3060cp-rev-2.html
+-- https://en.ids-imaging.com/store/produkte/kameras/ui-3260cp-rev-2.html
+- Others
+-- http://www.theimagingsource.com/en_US/products/cameras/usb-cmos-ccd-color/dfk23ux174/, $600
+-- http://subcimaging.com/product/1cam-3d/ (too expensive, $30k)
+-- http://www.oemcameras.com/enclosed-cameras/, $various
 
 ## Still Imaging
 Any still imaging devices onboard will only operate as high definition frame grabbers for scenes of interest (or merely intermittently). 
