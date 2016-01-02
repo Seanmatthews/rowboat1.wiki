@@ -1,5 +1,20 @@
 # Cameras & Imaging
 
+## Terms, Definitions, Etc
+
+### CMOS vs CCD
+In short, both are imaging sensors that convert light into electrical charge. However, they have differing characteristics. For more detail see [https://www.teledynedalsa.com/imaging/knowledge-center/appnotes/ccd-vs-cmos/ this]
+
+CMOS
+- Every pixel transmits its charge in parallel
+- Higher FPS
+- Lower noise
+- Smaller
+
+CCD
+- Every pixel's charge transferred through limited number of output nodes
+- More sensor surface area for light capture
+
 ## Video Imaging
 Video cameras onboard the sub will primarily be used for navigation and obstacle detection. However, they maintain a secondary purpose of recording each underwater excursion. 
 
