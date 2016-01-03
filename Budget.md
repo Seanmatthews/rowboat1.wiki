@@ -26,8 +26,6 @@ This is really for my own personal edification, but I figured I’d post it for 
 - Terminal connectors, $7
 - Jumper wires, $20
 - TRENDNet 5 port switch, $16
-- Tenergy 16V 4400mAh LiFePO4 10C Battery Pack(x4), $376
-- Tenergy 16V (5-Cell) LiFePO4 Battery Pack Charger(x2), $80
-- Tenergy 5-in-1 Cell Meter, $10
 - DROK® DC-DC Buck Converter, $14
 - Add-A-Circuit Low Profile Mini Fuse Holder, $14
+- GoPro Hero4 Black, $500
