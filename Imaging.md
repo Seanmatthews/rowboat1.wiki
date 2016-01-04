@@ -40,10 +40,10 @@ Numbered by importance:
 
 ### Candidates
 - Point Grey
--- https://www.ptgrey.com/grasshopper3-23-mp-color-usb3-vision-sony-pregius-imx174
--- https://www.ptgrey.com/blackfly-23-mp-color-usb3-vision-sony-pregius-imx249
--- https://www.ptgrey.com/grasshopper3-50-mp-color-usb3-vision-sony-pregius-imx250
--- https://www.ptgrey.com/grasshopper3-32-mp-color-usb3-vision-sony-pregius-imx252
+..- https://www.ptgrey.com/grasshopper3-23-mp-color-usb3-vision-sony-pregius-imx174
+..- https://www.ptgrey.com/blackfly-23-mp-color-usb3-vision-sony-pregius-imx249
+..- https://www.ptgrey.com/grasshopper3-50-mp-color-usb3-vision-sony-pregius-imx250
+..- https://www.ptgrey.com/grasshopper3-32-mp-color-usb3-vision-sony-pregius-imx252
 - Matrix Vision
 -- https://www.matrix-vision.com/USB3-vision-camera-mvbluefox3-2.html?camera=mvBlueFOX3-2024C
 -- https://www.matrix-vision.com/USB3-vision-camera-mvbluefox3-2.html?camera=mvBlueFOX3-2024aC
