@@ -14,8 +14,8 @@ This is really for my own personal edification, but I figured I’d post it for 
 - Acoustic positioning, $5000
 
 ## Costs to date
-- Odroid XU4(x1), C1+(x2), $226
-- MicroSD cards(x3), $54
+- Odroid XU4(1), C1+(2), $226
+- MicroSD cards(3), $54
 - OpenROV IMU, $123
 - SparkFun Razor IMU, $75
 - UGreen LAN Adapter, $14
@@ -29,3 +29,5 @@ This is really for my own personal edification, but I figured I’d post it for 
 - DROK® DC-DC Buck Converter, $14
 - Add-A-Circuit Low Profile Mini Fuse Holder, $14
 - GoPro Hero4 Black, $500
+- Point Grey Blackfly (BFLY-U3-23S6M-C), $520
+- Headway 40152S LiFePo4 cells (8) + charger, $358
