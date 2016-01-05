@@ -31,3 +31,4 @@ This is really for my own personal edification, but I figured I’d post it for 
 - GoPro Hero4 Black, $500
 - Point Grey Blackfly (BFLY-U3-23S6M-C), $520
 - Headway 40152S LiFePo4 cells (8) + charger, $358
+- DeWalt contractor chest, $60
