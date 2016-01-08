@@ -9,6 +9,9 @@ Welcome to the rowboat1 wiki!
 * [[System Design|System Design]]
 * [[Power Budget|Power Budget]]
 
+## Component Operation
+* [[GoPro Interfacing|GoPro Interfacing]]
+
 ## Component Research
 * [[IMU|IMU]]
 * [[Acoustic Sensor|Acoustic Sensor]]
