@@ -35,3 +35,4 @@ This is really for my own personal edification, but I figured I’d post it for 
 - 0.5G Thermally conductive potting compound, $121
 - ATC blade fuses 80 pack, $20
 - 300ft 14/18 AWG GXL wire, $70
+- 40 12g CO2 cartridges, $13
