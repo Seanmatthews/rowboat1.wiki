@@ -32,3 +32,5 @@ This is really for my own personal edification, but I figured I’d post it for 
 - Point Grey Blackfly (BFLY-U3-23S6M-C), $520
 - Headway 40152S LiFePo4 cells (8) + charger, $358
 - DeWalt contractor chest, $60
+- 0.5G Thermally conductive potting compound, $121
+- ATC blade fuses 80 pack, $20
