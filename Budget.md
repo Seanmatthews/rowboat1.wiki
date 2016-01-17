@@ -37,3 +37,4 @@ This is really for my own personal edification, but I figured I’d post it for 
 - 300ft 14/18 AWG GXL wire, $70
 - 40 12g CO2 cartridges, $13
 - 6" diameter polycarbonate tube, $43
+- 6 aluminum tubes + 2 aluminum endcaps, $95
