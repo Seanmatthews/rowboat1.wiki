@@ -13,7 +13,7 @@ This is really for my own personal edification, but I figured I’d post it for 
 - IMU, $2000
 - Acoustic positioning, $5000
 
-## Costs to date - $3908
+## Costs to date - $3928
 - Odroid XU4(1), C1+(2), $226
 - MicroSD cards(3), $54
 - OpenROV IMU, $123
@@ -30,6 +30,7 @@ This is really for my own personal edification, but I figured I’d post it for 
 - Add-A-Circuit Low Profile Mini Fuse Holder, $14
 - GoPro Hero4 Black, $500
 - Point Grey Blackfly (BFLY-U3-23S6M-C), $520
+- 2x Point Grey tripod mounts, $20
 - Headway 40152S LiFePo4 cells (8) + charger, $358
 - DeWalt contractor chest, $60
 - 0.5G Thermally conductive potting compound, $121
