@@ -13,7 +13,7 @@ This is really for my own personal edification, but I figured I’d post it for 
 - IMU, $2000
 - Acoustic positioning, $5000
 
-## Costs to date
+## Costs to date - $3908
 - Odroid XU4(1), C1+(2), $226
 - MicroSD cards(3), $54
 - OpenROV IMU, $123
