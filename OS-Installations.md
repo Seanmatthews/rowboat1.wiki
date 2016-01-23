@@ -9,3 +9,6 @@ The Arbiter uses a 16GB UHC-I class ?? microSD card.
 
 ## Safety
 The Arbiter uses a 16GB UHC-I class ?? microSD card.
+
+## Vagrant boxes
+- https://vagrantcloud.com/shadowrobot
