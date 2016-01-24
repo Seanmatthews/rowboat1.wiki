@@ -10,7 +10,7 @@ http://forum.odroid.com/viewtopic.php?f=99&t=15762&p=102981&hilit=wifi+setup#p10
 http://forum.odroid.com/viewtopic.php?f=112&t=12575&p=87421&hilit=wifi+setup#p87421
 http://forum.odroid.com/viewtopic.php?f=116&t=12324
 
-## SBCs
+## What we have
 
 ### Odroid XU4
 [Specs](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G143452239825) 
