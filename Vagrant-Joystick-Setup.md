@@ -53,4 +53,4 @@ exec xboxdrv -D --detach-kernel-driver --silent --dbus disabled
 ## 7. ROS joy node
 1. `rosparam set joy_node/dev “/dev/input/js<#>”`
 2. `rosrun joy joy_node`
-3. `rostopic echo joy`
+3. `rostopic echo /joy`
