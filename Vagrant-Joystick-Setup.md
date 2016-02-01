@@ -24,8 +24,8 @@ vb.customize ["modifyvm", :id, "--usbehci", "on"]
 vb.customize ["usbfilter", "add", "0",
   "--target", :id,
   "--name", "xbox360",
-  "--vendorid", “<your vendor id>“,
-  "--productid", “<your product id>“]
+  "--vendorid", "<your vendor id>",
+  "--productid", "<your product id>"]
 ```
 
 Save the file, then `vagrant reload`. When it’s finished, `vagrant ssh` into the VM.
@@ -51,6 +51,6 @@ exec xboxdrv -D --detach-kernel-driver --silent --dbus disabled
 * `echo “joydev” | sudo tee —-append /etc/modules`
 
 ## 7. ROS joy node
-1. `rosparam set joy_node/dev “/dev/input/js<#>”`
+1. `rosparam set joy_node/dev "/dev/input/js<#>"`
 2. `rosrun joy joy_node`
 3. `rostopic echo /joy`
