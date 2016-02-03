@@ -47,7 +47,7 @@ http://www.powerstream.com/LLLF.htm
 
 ## Joy
 
-## Twist_Cmd_Vel
+## Teleop_twist_joy
 
 ## Controller Translator
 
