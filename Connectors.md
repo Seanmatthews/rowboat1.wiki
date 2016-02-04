@@ -8,6 +8,7 @@
 * 1 x AWQ4/24SBC $284.20
 * 6 x AWQ4/24MP $33.40
 * AWO-P/S-BC-w/G or AWO-P/S-BC-w/G ???
+* Ask about ethernet/cat6/cat5e
 
 ### SubConn (MacArtney)
 * [Website](http://www.macartney.com/what-we-offer/systems-and-products/connectivity/subconn)
