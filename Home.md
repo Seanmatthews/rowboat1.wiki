@@ -18,6 +18,7 @@ Welcome to the rowboat1 wiki!
 * [[Imaging|Imaging]]
 * [[Batteries|Batteries]]
 * [[SBC|SBC]]
+* [[Connectors|Connectors]]
 
 ## Ancillary
 * [[Budget|Budget]]
