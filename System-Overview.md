@@ -43,11 +43,17 @@ http://www.powerstream.com/LLLF.htm
 ### Guardian
 
 ## Navigator
-### Guardian
-### Maestro
-### Joy
-### Teleop_twist_joy
-### Controller Translator
+### guardian
+To be deprecated in favor of diagnostic_aggregator
+
+### diagnostic_aggregator ([ROS wiki](http://wiki.ros.org/diagnostic_aggregator))
+
+
+### pololu_maestro
+### joy
+### teleop_twist_joy
+### controller_translator
+A passthrough node that translated cmd_vel messages into PWM signals to control the thrusters, it operates at the frequency at which it receives control messages.
 
 ## Other
 ### rowboat_msgs
