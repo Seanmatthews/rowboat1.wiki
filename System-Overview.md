@@ -47,7 +47,7 @@ http://www.powerstream.com/LLLF.htm
 To be deprecated in favor of diagnostic_aggregator
 
 ### diagnostic_aggregator ([ROS wiki](http://wiki.ros.org/diagnostic_aggregator))
-
+Used to aggregate status messages and broadcast the health of the system.
 
 ### pololu_maestro
 ### joy
