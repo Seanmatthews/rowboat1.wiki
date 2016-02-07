@@ -37,18 +37,21 @@ http://www.powerstream.com/LLLF.htm
 
 ## Computers
 
-## Arbiter
-
 ## Operator GUI
 
-## Guardian
+## Arbiter
+### Guardian
 
-## Maestro
+## Navigator
+### Guardian
+### Maestro
+### Joy
+### Teleop_twist_joy
+### Controller Translator
 
-## Joy
+## Other
+### rowboat_msgs
+Contains all messages and services used by the entire system.
 
-## Teleop_twist_joy
-
-## Controller Translator
-
-##
+### rowboat_launch
+Contains all launch, parameter, and xml files used by the entire system.
