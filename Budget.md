@@ -43,3 +43,10 @@ This is really for my own personal edification, but I figured I’d post it for 
 - Anderson powerpole connector, $14
 - 2x 100W DC converters, $45
 - breadboarding supplies, $40
+- Tenergy TB6AC+80W 8A battery charger, $47
+- 2x GL-MT300N, $50
+- Thermal pad, $10
+- Arctic silver 5, $8
+- Copper thermal pads, $7
+- 2x DROK 20A 100W DC buck converter 12V to 5V, $45
+- Digital calipers, $30
