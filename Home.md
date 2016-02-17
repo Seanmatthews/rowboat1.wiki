@@ -10,7 +10,8 @@ Welcome to the rowboat1 wiki!
 * [[Power Budget|Power Budget]]
 
 ## Component Operation
-* [[GoPro Interfacing|GoPro Interfacing]]
+* [[GoPro Hero 5 Black|GoPro Interfacing]]
+* [[Pololu Maestro|Pololu Maestro]]
 
 ## Component Research
 * [[IMU|IMU]]
