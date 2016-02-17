@@ -50,3 +50,5 @@ This is really for my own personal edification, but I figured I’d post it for 
 - Copper thermal pads, $7
 - 2x DROK 20A 100W DC buck converter 12V to 5V, $45
 - Digital calipers, $30
+- 4 x 6" acrylic tube, $210
+- Acrylic for electronics trays, acrylic polish, $78
