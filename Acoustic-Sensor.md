@@ -19,7 +19,7 @@ We want a molded hydrophone, perhaps around 37.5kHz.
 - http://sensortech.ca/custom-hydrophones/\
 - http://www.benthowave.com/products/BII-7000omnihydrophones.html \'97 ~$1000
 
-## Resources\
+## Resources
 - https://en.wikipedia.org/wiki/Underwater_acoustic_positioning_system
 - Locator beacon \'97 https://en.wikipedia.org/wiki/Underwater_locator_beacon
 - https://forum.openrov.com/t/acoustic-modems-location-and-pingers/2007
