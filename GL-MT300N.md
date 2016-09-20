@@ -7,9 +7,12 @@ On fresh reset:
 0. [Optional] Check & download current firmware version [here](http://www.gl-inet.com/firmware/mt300n/).
 1. Connect device to computer via the device's labeled LAN port. This is easier on a PC with dual LAN ports because the default IP address will be 192.168.8.1.
 2. In a browser, go to **192.168.8.1**. The default password is **admin**.
-3. In the router config page, go to Settings > WAN Settings > Repeater
-4. Set the SSID to your wireless
-
+3. In the router config page, go to Settings > WAN Settings > Repeater.
+4. Set the SSID to your wireless network, set your password, and use mode WISP.
+5. Go to Settings > Access port and password to set the Access Password for the next step.
+5. `ssh root@192.168.8.1`
+6. Edit `/etc/config/network` such the first line of `config interface 'lan'` is `option ifname 'eth0.1 eth0.2'`
+7. Under `config interface 'wan'`, delete the line starting with **ifname**
 
 # References
 * https://wiki.openwrt.org/toh/gl-inet/gl.inet_gl-mt300n_v1
