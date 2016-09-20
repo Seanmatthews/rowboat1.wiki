@@ -13,6 +13,9 @@ On fresh reset:
 5. `ssh root@192.168.8.1`
 6. Edit `/etc/config/network` such the first line of `config interface 'lan'` is `option ifname 'eth0.1 eth0.2'`
 7. Under `config interface 'wan'`, delete the line starting with **ifname**
+8. Power-cycle your device
+
+Now, both the LAN and WAN ethernet ports will act as LAN ports.
 
 # References
 * https://wiki.openwrt.org/toh/gl-inet/gl.inet_gl-mt300n_v1
