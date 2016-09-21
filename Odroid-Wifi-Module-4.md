@@ -12,4 +12,4 @@ iface wlan0 inet dhcp
   wpa-ssid <SSID>
   wpa-psk <copied psk string>
 ```
-1. `ifup wlan0`
+7. `ifup wlan0`
