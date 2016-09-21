@@ -22,7 +22,7 @@ Now, both the LAN and WAN ethernet ports will act as LAN ports.
 When developing for a system that itself contains a router, it can be bothersome to switch between dev and regular networks. In my case, the GL-MT300N is the on-board sub router. Hence, it's not usually on, it has no connection to the internet, and its two LAN ports are occupied by the two on-board computers. By bridging the router to a primary router, it will automatically connect to that router and use the primary's DHCP and subnet, offering seamless access to all sub computers from the primary network.
 
 Follow the instructions [here](https://wiki.openwrt.org/doc/recipes/relayclient), but apply the following changes:
-* Add the following command to the beginning of step 2: `uci set wireless.@wifi-iface[0].key=secret-key`
+* Add the following command to the beginning of step 2: `uci set wireless.@wifi-iface[0].wds=0`
 * Also in step 2, change the encryption type to `psk2`
 * You may need to power-cycle the router between steps 2 and 3
 * Don't perform step 8. The router is not multi-SSID capable.
