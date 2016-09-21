@@ -6,7 +6,8 @@ We use the [Odroid Wifi Module 4](http://www.hardkernel.com/main/products/prdt_i
 1. `wpa_passphrase <SSID> <password>` where _SSID_ is the name of the wireless network and _password_ is the network's password
 1. Copy the resultant string of characters from `psk=...`
 1. Add the following interface to your **/etc/network/interfaces** file:
-`auto wlan0`
-`iface wlan0 inet dhcp`
-  `wpa-ssid <SSID>`
-  `wpa-psk <copied psk string>`
+
+`auto wlan0
+iface wlan0 inet dhcp
+  wpa-ssid <SSID>
+  wpa-psk <copied psk string>`
