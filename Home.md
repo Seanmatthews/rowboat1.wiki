@@ -5,6 +5,7 @@ Welcome to the rowboat1 wiki!
 * [[OS Creation & Flashing|OS Creation & Flashing]]
 * [[OS Installations|OS Installations]]
 * [[GL MT300N]]
+* [[Odroid Wifi Module 4]]
 
 ## Design
 * [[System Design|System Design]]
