@@ -12,4 +12,5 @@ We use the [Odroid Wifi Module 4](http://www.hardkernel.com/main/products/prdt_i
     wpa-ssid <SSID>
     wpa-psk <copied psk string>
 ```
-1. `ifup wlan0`
+
+The interface will come up when the computer boots. To start it immediately, perform the command `ifup wlan0`.
