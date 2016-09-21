@@ -4,7 +4,7 @@ The purpose of these instructions is to configure the GL-MT300N so that it piggy
 The GL-MT300N has one default LAN port and one default WAN port. Through OpenWRT (which comes pre-installed on the router), we can configure the router so that both ports act as LAN ports. 
 
 On fresh reset:
-0. [Optional] Check & download current firmware version [here](http://www.gl-inet.com/firmware/mt300n/).
+1. [Optional] Check & download current firmware version [here](http://www.gl-inet.com/firmware/mt300n/).
 1. Connect device to computer via the device's labeled LAN port. This is easier on a PC with dual LAN ports because the default IP address will be 192.168.8.1.
 2. In a browser, go to **192.168.8.1**. The default password is **admin**.
 3. In the router config page, go to Settings > WAN Settings > Repeater.
