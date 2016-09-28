@@ -14,3 +14,4 @@ The GoPro creates its own network and wishes to be the primary network. What if 
 * https://github.com/Seanmatthews/goprohero3
 * https://github.com/KonradIT/goprowifihack
 * http://goprohero.readthedocs.io/en/latest/Wifi%20Research/
+* https://www.yatko.com/live-streaming/gopro-live-streaming
