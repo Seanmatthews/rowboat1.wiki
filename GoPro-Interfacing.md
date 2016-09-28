@@ -7,7 +7,7 @@
 The GoPro creates its own network and wishes to be the primary network. What if we direct the [[GL MT300N]] router to connect to bridge the GoPro network? Then, in turn, we can bridge another router (the actual primary router, with internet connection) onto that same network. When the GoPro is not active, will the other two networks operate normally?
 
 ## Stream Attributes
-`Input #0, mpegts, from 'udp://10.5.5.9:8554':
+  Input #0, mpegts, from 'udp://10.5.5.9:8554':
 
   Duration: N/A, start: 7.381333, bitrate: N/A
 
