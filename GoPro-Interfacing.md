@@ -8,6 +8,7 @@ The GoPro creates its own network and wishes to be the primary network. What if 
 
 ## Stream Attributes
 `Input #0, mpegts, from 'udp://10.5.5.9:8554':`
+
   `Duration: N/A, start: 7.381333, bitrate: N/A`
   `Program 1`
     `Stream #0:1[0x1011]: Video: h264 (Main) ([27][0][0][0] / 0x001B), yuvj420p(pc, bt709), 432x240 [SAR 1:1 DAR 9:5], 29.97 tbr, 90k tbn, 59.94 tbc`
