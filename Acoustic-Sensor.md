@@ -24,3 +24,4 @@ We want a molded hydrophone, perhaps around 37.5kHz.
 - Locator beacon \'97 https://en.wikipedia.org/wiki/Underwater_locator_beacon
 - https://forum.openrov.com/t/acoustic-modems-location-and-pingers/2007
 - https://forum.openrov.com/t/acoustic-location-system/1295
+- (waterproofing) https://youtu.be/Z3vIcjI8Lmc
