@@ -27,4 +27,4 @@ Welcome to the rowboat1 wiki!
 * [[Budget|Budget]]
 * [[Thoughts|Thoughts]]
 * [[Materials & Working Them|Materials & Working Them]]
-* [[Local Metal Fabrication]]
+* [[Local Services]]
