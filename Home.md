@@ -22,6 +22,7 @@ Welcome to the rowboat1 wiki!
 * [[Batteries|Batteries]]
 * [[SBC|SBC]]
 * [[Connectors|Connectors]]
+* [[Lighting]]
 
 ## Ancillary
 * [[Budget|Budget]]
