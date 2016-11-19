@@ -7,8 +7,8 @@ Because we care more about the AUV finding its way back to us, moreso than a glo
 We want a molded hydrophone, perhaps around 37.5kHz.
 
 ## Sonar (for detecting bottom)
-- http://www.maxbotix.com/Ultrasonic_Sensors/Outdoor_Sensors.htm
--- Particularly: http://www.maxbotix.com/Ultrasonic_Sensors/MB7092.htm
+* http://www.maxbotix.com/Ultrasonic_Sensors/Outdoor_Sensors.htm
+** Particularly: http://www.maxbotix.com/Ultrasonic_Sensors/MB7092.htm
 
 ## Pingers
 - http://www.jwfishers.com/pingers.htm, prices on site
