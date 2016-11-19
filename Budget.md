@@ -53,3 +53,4 @@ This is really for my own personal edification, but I figured I’d post it for 
 - 4 x 6" acrylic tube, $210
 - Acrylic for electronics trays, acrylic polish, $78
 - 30x O-rings, $30
+- 2x LumeCubes, GoPro mount, $185
