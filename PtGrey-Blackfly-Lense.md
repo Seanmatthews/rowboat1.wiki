@@ -27,7 +27,7 @@ With megapixel sensors, we need to ensure that the lense have a MP rating that m
   * f/1.4
   * $472
   * 81.5 HFOV
-* https://www.thorlabs.com/thorproduct.cfm?partnumber=MVL12M1
+* ~~https://www.thorlabs.com/thorproduct.cfm?partnumber=MVL12M1~~
   * 12mm
   * f/1.4
   * $377
