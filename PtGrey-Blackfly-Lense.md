@@ -22,7 +22,7 @@ With megapixel sensors, we need to ensure that the lense have a MP rating that m
   * 12-25mm focal length
   * $$$ ?
   * Likely similar FOV to 12mm below
-* https://www.thorlabs.com/thorproduct.cfm?partnumber=MVL8M1
+* :+1: https://www.thorlabs.com/thorproduct.cfm?partnumber=MVL8M1
   * 8mm focal length
   * f/1.4
   * $472
