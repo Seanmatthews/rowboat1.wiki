@@ -10,6 +10,7 @@ We want a molded hydrophone, perhaps around 37.5kHz.
 * http://www.maxbotix.com/Ultrasonic_Sensors/Outdoor_Sensors.htm
   * Particularly: http://www.maxbotix.com/Ultrasonic_Sensors/MB7092.htm
 
+![](http://www.maxbotix.com/pictures/WR/WR%20Sensor%20Beam%20Patterns.gif)
 
 ## Pingers
 - http://www.jwfishers.com/pingers.htm, prices on site
