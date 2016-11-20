@@ -6,6 +6,12 @@ The camera has an unusual optical format of 1/1.2", and not many lenses for the 
 ### FOV
 ![](http://www.wecusurveillance.com/files/891125/uploaded/FOVchart.jpg)
 
+Field of view (FOV) is determined by the lense focal length as well as the size of the particular dimension of the sensor. That is, for horizontal FOV, 
+`HFOV = 2 * tan^-1(h/2f)`
+where _f_ is the focal length and _h_ is the horizontal size of the sensor. See the resource link below for more technical details.
+
+For our application, imagine that the camera is angled forward-down at some angle, and views the sea floor from a range of ~two feet. At 80deg angular FOV, the camera will see a width of sea floor of 1.68ft (and in front of itself), only slightly wider than the sub itself. At 1920 pixels wide, that means the image produced will represent each millimeter with almost 4 pixels! Pretty good. We could even have the sub move over the ground from a little higher up, but then we'd obtain less resolute picture details and would need to increase the lumen output from the lights (expensive in both power and pecuniary budgets). 
+
 ## Megapixel Resolution
 With megapixel sensors, we need to ensure that the lense have a MP rating that meets or exceeds that of the sensor. A lense with a higher MP rating has optical components capable of projecting images onto the sensor at a resolution high enough for it.
 
@@ -44,3 +50,4 @@ With megapixel sensors, we need to ensure that the lense have a MP rating that m
 * [Selecting a lense for your camera](https://www.ptgrey.com/tan/10694)
 * [Camera sensor reference](http://www.sony-semicon.co.jp/products_en/IS/sensor0/img/product/cmos/IMX249LQJ_LLJ_Flyer.pdf)
 * [Camera reference](https://www.ptgrey.com/blackfly-23-mp-mono-usb3-vision-sony-pregius-imx249)
+* [Field of view](http://www.edmundoptics.com/resources/application-notes/imaging/understanding-focal-length-and-field-of-view/)
