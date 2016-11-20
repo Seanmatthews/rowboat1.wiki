@@ -27,5 +27,9 @@
 * 1.5" cube
 * Bluetooth control, but no open API
 
+## Ultraviolet lights?
+* http://www.uwkinetics.com/lights
+* Check the wavelength transmission percentage of the lense!
+
 ## Resources
 * http://www.backscatter.com/learn/article/article.php?ID=225
