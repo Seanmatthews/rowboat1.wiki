@@ -4,7 +4,7 @@ Lenses for Point Grey Mono USB3 camera BFLY-U3-23S6M-C
 The camera has an unusual optical format of 1/1.2, and not many lenses for the format exist. Though a larger optical format may be used, but there will likely be a loss of resolution.
 
 ### FOV
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwj-is-AmLbQAhXCNSYKHbPCDZUQjRwIBw&url=http%3A%2F%2Fwww.wecusurveillance.com%2Fcctvlens&psig=AFQjCNGGCQ5ef5NTSDW5bMGnKls0C_G1ug&ust=1479691544057066)
+![](http://www.wecusurveillance.com/files/891125/uploaded/FOVchart.jpg)
 
 ## Megapixel Resolution
 With megapixel sensors, we need to ensure that the lense have a MP rating that meets or exceeds that of the sensor. A lense with a higher MP rating has optical components capable of projecting images onto the sensor at a resolution high enough for it.
