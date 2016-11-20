@@ -42,10 +42,10 @@ With megapixel sensors, we need to ensure that the lense have a MP rating that m
   * $650
   * 8mm
   * f/1.4-1.6
-  * < 80 FOV (80 @ 1")
+  * < 80 FOV (80 @ 1", likely 55deg @ 1/1.2")
   * 1" format
-* http://www.edmundoptics.com/imaging-lenses/fixed-focal-length-lenses/1-inch-format-fixed-focal-length-lenses/63244/
-  * Like above, but 55 FOV
+* ~~http://www.edmundoptics.com/imaging-lenses/fixed-focal-length-lenses/1-inch-format-fixed-focal-length-lenses/63244/~~
+  * Like above, but even smaller FOV (likely < 30deg)
 
 ## Resources
 * [Selecting a lense for your camera](https://www.ptgrey.com/tan/10694)
