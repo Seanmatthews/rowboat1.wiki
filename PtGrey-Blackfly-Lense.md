@@ -31,6 +31,12 @@ With megapixel sensors, we need to ensure that the lense have a MP rating that m
   * $150 ($120 sale)
   * f/1.4
   * 12mm
+* http://www.edmundoptics.com/imaging-lenses/fixed-focal-length-lenses/1-inch-format-fixed-focal-length-lenses/63243/
+  * $650
+  * 8mm
+  * f/1.4-1.6
+  * 80 FOV
+  * 1" format
 
 ## Resources
 * [Selecting a lense for your camera](https://www.ptgrey.com/tan/10694)
