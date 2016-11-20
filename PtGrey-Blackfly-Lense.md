@@ -32,6 +32,7 @@ With megapixel sensors, we need to ensure that the lense have a MP rating that m
   * f/1.4
   * $377
   * 57.8 HFOV
+  * ! 1ft min object distance
 * http://www.rmaelectronics.com/senko-mfa1614-3m-2-3-16mm-f1-4-manual-iris-c-mount-lens-m27-x-0-5-filter-thread-3-megapixel-rated/
   * ~30 HFOV
   * $150 ($120 sale)
