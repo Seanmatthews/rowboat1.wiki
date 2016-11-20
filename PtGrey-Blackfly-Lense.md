@@ -1,7 +1,7 @@
 Lenses for Point Grey Mono USB3 camera BFLY-U3-23S6M-C 
 
 ## Optical Format (Sensor Size)
-The camera has an unusual optical format of 1/1.2, and not many lenses for the format exist. Though a larger optical format may be used, but there will likely be a loss of resolution.
+The camera has an unusual optical format of 1/1.2", and not many lenses for the format exist. Though a larger optical format may be used, but there will likely be a loss of resolution. For our purposes, we can viably consider the next size up, which is 1". It looks like some manufacturers (see SENKO lense below) have success in using their 2/3" lenses with the 1/1.2" format, but I'm wary of potential cropping.
 
 ### FOV
 ![](http://www.wecusurveillance.com/files/891125/uploaded/FOVchart.jpg)
@@ -26,7 +26,7 @@ With megapixel sensors, we need to ensure that the lense have a MP rating that m
   * f/1.4
   * $377
   * 57.8 HFOV
-* http://www.rmaelectronics.com/senko-hfa1214-3m-1-1-8-12mm-f1-4-manual-iris-c-mount-lens-m27-x-0-5-filter-thread-3-megapixel-rated/
+* http://www.rmaelectronics.com/senko-mfa1614-3m-2-3-16mm-f1-4-manual-iris-c-mount-lens-m27-x-0-5-filter-thread-3-megapixel-rated/
   * ~30 HFOV
   * $150 ($120 sale)
   * f/1.4
