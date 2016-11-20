@@ -15,4 +15,4 @@ My short list of local services with which I've worked.
   * http://rtdtool.com/capabilities/metal-fabrication/
   * http://www.emachineshop.com/
 
-eMachineShop semms the most reliable among these because their ordering process is all automated. All others require interfacing humans. However, I'm concerned that they'd be more unwilling to fix a problem with an order, given a belief in the flawlessness of their automated process.
+eMachineShop seems the most reliable among these because their ordering process is all automated. All others require interfacing humans. However, I'm concerned that they'd be more unwilling to fix a problem with an order, given a belief in the flawlessness of their automated process.
