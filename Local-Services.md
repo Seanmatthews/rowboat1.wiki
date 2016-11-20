@@ -9,7 +9,8 @@ My short list of local services with which I've worked.
 * Local
   * http://www.brooklyncustom.com/
   * http://www.pmfmetal.com/
-  * http://associatedfabrication.com/
+  * ~~http://associatedfabrication.com/~~
+    * does not machine small parts
   * http://timburllc.com/
 * Not local
   * http://rtdtool.com/capabilities/metal-fabrication/
