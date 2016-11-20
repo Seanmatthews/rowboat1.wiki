@@ -69,5 +69,4 @@ Numbered by importance:
 1. Size/Weight - Once again, the smaller and lighter, the better.
 1. Temperature - Most cameras will operate within the NYC oceans temperature range (~0C to ~25C)
 
-### Candidates
-TBD
+
