@@ -11,7 +11,8 @@ My short list of local services with which I've worked.
   * http://www.pmfmetal.com/
   * ~~http://associatedfabrication.com/~~
     * does not machine small parts
-  * http://timburllc.com/
+  * ~~http://timburllc.com/~~
+    * only works with aluminum sheets
 * Not local
   * http://rtdtool.com/capabilities/metal-fabrication/
   * http://www.emachineshop.com/
