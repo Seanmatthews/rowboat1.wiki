@@ -54,3 +54,6 @@ This is really for my own personal edification, but I figured I’d post it for 
 - Acrylic for electronics trays, acrylic polish, $78
 - 30x O-rings, $30
 - 2x LumeCubes, GoPro mount, $185
+- Plugable bluetooth dongle, $14
+- OJA bluetooth dongle, $13
+- Ubertooth One, $120
