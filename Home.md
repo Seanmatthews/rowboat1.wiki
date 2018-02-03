@@ -10,6 +10,7 @@ Welcome to the rowboat1 wiki!
 ## Design
 * [[System Design|System Design]]
 * [[Power Budget|Power Budget]]
+* [[Parts List]]
 
 ## Component Operation
 * [[GoPro Hero 5 Black|GoPro Interfacing]]
